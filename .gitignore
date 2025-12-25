@@ -1,0 +1,35 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略虚拟环境 (千万别传这个)
+venv/
+venv_gpu/
+.venv/
+_internal/
+
+# 忽略打包生成的文件 (EXE别传源码库，用Release传)
+build/
+dist/
+*.spec
+
+# 忽略所有模型文件
+*.gguf
+models/
+
+# 忽略临时数据
+*.log
+*.csv
+.DS_Store
+.vscode/
+.antigravity/
+
+venv_gpu_312/
+
+*.exe
+
+*.dll
+
+*.gguf
+
+*.bin

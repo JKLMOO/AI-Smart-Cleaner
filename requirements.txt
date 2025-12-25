@@ -1,0 +1,4 @@
+flet
+llama-cpp-python
+send2trash
+pyinstaller
